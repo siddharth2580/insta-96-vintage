@@ -1,6 +1,6 @@
 <div align="center">
 
-# Insta '96 — 90s Analog Edition
+# insta-96-vintage — 90s Analog Edition
 
 **A Siddharth Production (SP)**
 
