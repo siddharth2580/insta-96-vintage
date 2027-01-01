@@ -47,3 +47,11 @@ insta-96-vintage/
     ├── App.jsx                # Lifted state & 3-column layout orchestration
     ├── index.css              # Design tokens, retro styling & keyframe animations
     └── main.jsx               # React entry point
+
+Tech StackLayerTechnologyUI LibraryReact (JSX, Functional Components, Hooks)Bundler / Dev ServerViteStylingCustom CSS Grid, Flexbox, CSS Variables & Keyframe AnimationsIcons & AssetsInline SVGs, Unsplash, PravatarDeploymentVercelGetting StartedClone the repository and run it locally:Bashgit clone [https://github.com/siddharth2580/insta-96-vintage.git](https://github.com/siddharth2580/insta-96-vintage.git)
+cd insta-96-vintage
+npm install
+npm run dev
+Build for production:Bashnpm run build
+npm run preview
+Siddharth Production (SP) EcosystemA personal digital hub for software builds, academic milestones, certifications, and visual moments.Insta '96 (Live Demo) — Permanent 90s analog feed edition deployed on Vercel.Siddharth Production — Central portfolio and digital archive featuring an editorial design system, light/dark mode, and English/Hinglish (EN | HI) toggle.HinglishTube — Turn YouTube videos and transcripts into structured study notes in Hinglish or English (Short mode & Long mode, bring your own API key).Notes (Chrome Extension) — Manifest V3 Chrome extension that records online class tab audio in the background and generates timestamped transcripts privately in your browser.ConnectLive Project: insta-96-vintage.vercel.appWebsite: siddharthproduction.vercel.appGitHub: github.com/siddharth2580Instagram: @thesiddharth.inThreads: @thesiddharth.inBuilt with curiosity by Siddharth · Siddharth Production (SP)
