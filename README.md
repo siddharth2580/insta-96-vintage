@@ -319,35 +319,6 @@ A personal software development and creative technology initiative focused on bu
 
 ---
 
-## 🤝 Contributing
-
-Contributions, suggestions, and improvements are welcome.
-
-If you would like to contribute:
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Implement your changes.
-4. Test the application locally.
-5. Commit your changes with a descriptive message.
-6. Open a Pull Request describing your contribution.
-
-```bash
-git checkout -b feature/your-feature-name
-git commit -m "feat: add your feature"
-git push origin feature/your-feature-name
-```
-
----
-
-## 📄 License
-
-No license has currently been specified for this repository.
-
-Unless a license is added, all rights remain with the copyright holder. Please contact the repository owner before redistributing or using the project beyond applicable legal permissions.
-
----
-
 <div align="center">
 
 ### Made with curiosity, creativity & code.
