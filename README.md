@@ -1,6 +1,6 @@
  <div align="center">
 
-# 📸 Insta '96 — Vintage Edition
+# 📸 insta-96-vintage — Vintage Edition
 
 ### A 90s Analog Social Experience
 
@@ -356,7 +356,7 @@ Unless a license is added, all rights remain with the copyright holder. Please c
 
 *Reimagining the digital experience, one project at a time.*
 
-[Live Application](https://insta-96-vintage.vercel.app/) · [Portfolio](https://siddharthproduction.vercel.app/) · [GitHub](https://github.com/siddharth2580)
+[Live Application](https://insta-96-vintage.vercel.app/) · [Website](https://siddharthproduction.vercel.app/) · [GitHub](https://github.com/siddharth2580) · [Instagram](https://www.instagram.com/thesiddharth.in/) · [Threads](https://www.threads.com/@thesiddharth.in?xmt=AQG0MEPzNrlF2USg-V7X-J1OvUAt5lk4OED1bkB-TbvsKKo)
 
 © Siddharth Production
 
